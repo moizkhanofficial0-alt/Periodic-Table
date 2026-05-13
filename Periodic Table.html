@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+   ="UTF-8">
+<title>Periodic Table</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    background:#222;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width:1180px;
+    margin:15px auto;
+    background:#dcdcdc;
+    padding:10px;
+}
+
+.title{
+    background:#f1ed58;
+    text-align:center;
+    font-size:82px;
+    font-weight:bold;
+    padding:10px;
+    margin-bottom:8px;
+}
+
+table{
+    border-collapse:collapse;
+    margin:auto;
+}
+
+td{
+    width:58px;
+    height:58px;
+    border:1px solid #4c8ba6;
+    text-align:center;
+    vertical-align:middle;
+    position:relative;
+    font-weight:bold;
+}
+
+.number{
+    position:absolute;
+    top:3px;
+    left:5px;
+    font-size:11px;
+}
+
+.symbol{
+    font-size:28px;
+}
+
+/* COLORS */
+
+.pink{
+    background:#ddb3ff;
+}
+
+.blue{
+    background:#9fd2ff;
+}
+
+.orange{
+    background:#ffb27e;
+}
+
+.green{
+    background:#d8f29d;
+}
+
+.yellow{
+    background:#f4e68a;
+}
+
+.gold{
+    background:#c89d00;
+}
+
+.white{
+    background:#f3f3f3;
+}
+
+.empty{
+    border:black;
+    background:white;
+}
+
+.red{
+    color:#d65a5a;
+}
+
+.greenText{
+    color:#2e9f3e;
+}
+
+.blueText{
+    color:#3b4cff;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="title">The Periodic Table</div>
+
+<table>
+
+<tr>
+
+<td class="orange">
+<div class="number greenText">1</div>
+<div class="symbol greenText">H</div>
+</td>
+
+<td colspan="16" class="empty"></td>
+
+<td class="white">
+<div class="number greenText">2</div>
+<div class="symbol greenText">He</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="pink">
+<center><div class="number">3</div></center>
+<div class="symbol">Li</div>
+</td>
+
+<td class="blue">
+<div class="number">4</div>
+<div class="symbol">Be</div>
+</td>
+
+<td colspan="10" class="empty"></td>
+
+<td class="gold">
+<div class="number">5</div>
+<div class="symbol">B</div>
+</td>
+
+<td class="orange">
+<div class="number">6</div>
+<div class="symbol">C</div>
+</td>
+
+<td class="orange">
+<div class="number">7</div>
+<div class="symbol greenText">N</div>
+</td>
+
+<td class="orange">
+<div class="number greenText">8</div>
+<div class="symbol greenText">O</div>
+</td>
+
+<td class="green">
+<div class="number greenText">9</div>
+<div class="symbol greenText">F</div>
+</td>
+
+<td class="white">
+<div class="number greenText">10</div>
+<div class="symbol greenText">Ne</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="pink">
+<div class="number">11</div>
+<div class="symbol">Na</div>
+</td>
+
+<td class="blue">
+<div class="number">12</div>
+<div class="symbol">Mg</div>
+</td>
+
+<td colspan="10" class="empty"></td>
+
+<td class="green">
+<div class="number">13</div>
+<div class="symbol">Al</div>
+</td>
+
+<td class="gold">
+<div class="number">14</div>
+<div class="symbol">Si</div>
+</td>
+
+<td class="orange">
+<div class="number">15</div>
+<div class="symbol">P</div>
+</td>
+
+<td class="orange">
+<div class="number">16</div>
+<div class="symbol">S</div>
+</td>
+
+<td class="green">
+<div class="number greenText">17</div>
+<div class="symbol greenText">Cl</div>
+</td>
+
+<td class="white">
+<div class="number greenText">18</div>
+<div class="symbol greenText">Ar</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="pink">
+<div class="number">19</div>
+<div class="symbol">K</div>
+</td>
+
+<td class="blue">
+<div class="number">20</div>
+<div class="symbol">Ca</div>
+</td>
+
+<td class="yellow">
+<div class="number">21</div>
+<div class="symbol">Sc</div>
+</td>
+
+<td class="yellow">
+<div class="number">22</div>
+<div class="symbol">Ti</div>
+</td>
+
+<td class="yellow">
+<div class="number">23</div>
+<div class="symbol">V</div>
+</td>
+
+<td class="yellow">
+<div class="number">24</div>
+<div class="symbol">Cr</div>
+</td>
+
+<td class="yellow">
+<div class="number">25</div>
+<div class="symbol">Mn</div>
+</td>
+
+<td class="yellow">
+<div class="number">26</div>
+<div class="symbol">Fe</div>
+</td>
+
+<td class="yellow">
+<div class="number">27</div>
+<div class="symbol">Co</div>
+</td>
+
+<td class="yellow">
+<div class="number">28</div>
+<div class="symbol">Ni</div>
+</td>
+
+<td class="yellow">
+<div class="number">29</div>
+<div class="symbol">Cu</div>
+</td>
+
+<td class="yellow">
+<div class="number">30</div>
+<div class="symbol">Zn</div>
+</td>
+
+<td class="green">
+<div class="number blueText">31</div>
+<div class="symbol blueText">Ga</div>
+</td>
+
+<td class="gold">
+<div class="number">32</div>
+<div class="symbol">Ge</div>
+</td>
+
+<td class="gold">
+<div class="number">33</div>
+<div class="symbol">As</div>
+</td>
+
+<td class="orange">
+<div class="number">34</div>
+<div class="symbol">Se</div>
+</td>
+
+<td class="green">
+<div class="number blueText">35</div>
+<div class="symbol blueText">Br</div>
+</td>
+
+<td class="white">
+<div class="number greenText">36</div>
+<div class="symbol greenText">Kr</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="pink">
+<div class="number">37</div>
+<div class="symbol">Rb</div>
+</td>
+
+<td class="blue">
+<div class="number">38</div>
+<div class="symbol">Sr</div>
+</td>
+
+<td class="yellow">
+<div class="number">39</div>
+<div class="symbol">Y</div>
+</td>
+
+<td class="yellow">
+<div class="number">40</div>
+<div class="symbol">Zr</div>
+</td>
+
+<td class="yellow">
+<div class="number">41</div>
+<div class="symbol">Nb</div>
+</td>
+
+<td class="yellow">
+<div class="number">42</div>
+<div class="symbol">Mo</div>
+</td>
+
+<td class="yellow">
+<div class="number red">43</div>
+<div class="symbol red">Tc</div>
+</td>
+
+<td class="yellow">
+<div class="number">44</div>
+<div class="symbol">Ru</div>
+</td>
+
+<td class="yellow">
+<div class="number">45</div>
+<div class="symbol">Rh</div>
+</td>
+
+<td class="yellow">
+<div class="number">46</div>
+<div class="symbol">Pd</div>
+</td>
+
+<td class="yellow">
+<div class="number">47</div>
+<div class="symbol">Ag</div>
+</td>
+
+<td class="yellow">
+<div class="number">48</div>
+<div class="symbol">Cd</div>
+</td>
+
+<td class="green">
+<div class="number">49</div>
+<div class="symbol">In</div>
+</td>
+
+<td class="green">
+<div class="number">50</div>
+<div class="symbol">Sn</div>
+</td>
+
+<td class="gold">
+<div class="number">51</div>
+<div class="symbol">Sb</div>
+</td>
+
+<td class="gold">
+<div class="number">52</div>
+<div class="symbol">Te</div>
+</td>
+
+<td class="white">
+<div class="number">53</div>
+<div class="symbol">I</div>
+</td>
+
+<td class="white">
+<div class="number greenText">54</div>
+<div class="symbol greenText">Xe</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="pink">
+<div class="number blueText">55</div>
+<div class="symbol blueText">Cs</div>
+</td>
+
+<td class="blue">
+<div class="number">56</div>
+<div class="symbol">Ba</div>
+</td>
+
+<td class="white">
+<div class="number">57-71</div>
+</td>
+
+<td class="yellow">
+<div class="number">72</div>
+<div class="symbol">Hf</div>
+</td>
+
+<td class="yellow">
+<div class="number">73</div>
+<div class="symbol">Ta</div>
+</td>
+
+<td class="yellow">
+<div class="number">74</div>
+<div class="symbol">W</div>
+</td>
+
+<td class="yellow">
+<div class="number">75</div>
+<div class="symbol">Re</div>
+</td>
+
+<td class="yellow">
+<div class="number">76</div>
+<div class="symbol">Os</div>
+</td>
+
+<td class="yellow">
+<div class="number">77</div>
+<div class="symbol">Ir</div>
+</td>
+
+<td class="yellow">
+<div class="number">78</div>
+<div class="symbol">Pt</div>
+</td>
+
+<td class="yellow">
+<div class="number">79</div>
+<div class="symbol">Au</div>
+</td>
+
+<td class="yellow">
+<div class="number blueText">80</div>
+<div class="symbol blueText">Hg</div>
+</td>
+
+<td class="green">
+<div class="number">81</div>
+<div class="symbol">Tl</div>
+</td>
+
+<td class="white">
+<div class="number">82</div>
+<div class="symbol">Pb</div>
+</td>
+
+<td class="green">
+<div class="number">83</div>
+<div class="symbol">Bi</div>
+</td>
+
+<td class="gold">
+<div class="number">84</div>
+<div class="symbol">Po</div>
+</td>
+
+<td class="white">
+<div class="number">85</div>
+<div class="symbol">At</div>
+</td>
+
+<td class="white">
+<div class="number greenText">86</div>
+<div class="symbol greenText">Rn</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="pink">
+<div class="number blueText">87</div>
+<div class="symbol blueText">Fr</div>
+</td>
+
+<td class="blue">
+<div class="number">88</div>
+<div class="symbol">Ra</div>
+</td>
+
+<td class="white">
+<div class="number">89-103</div>
+</td>
+
+<td class="yellow">
+<div class="number red">104</div>
+<div class="symbol red">Rf</div>
+</td>
+
+<td class="yellow">
+<div class="number red">105</div>
+<div class="symbol red">Db</div>
+</td>
+
+<td class="yellow">
+<div class="number red">106</div>
+<div class="symbol red">Sg</div>
+</td>
+
+<td class="yellow">
+<div class="number red">107</div>
+<div class="symbol red">Bh</div>
+</td>
+
+<td class="yellow">
+<div class="number red">108</div>
+<div class="symbol red">Hs</div>
+</td>
+
+<td class="yellow">
+<div class="number red">109</div>
+<div class="symbol red">Mt</div>
+</td>
+
+<td class="yellow">
+<div class="number red">110</div>
+<div class="symbol red">Ds</div>
+</td>
+
+<td class="yellow">
+<div class="number red">111</div>
+<div class="symbol red">Rg</div>
+</td>
+
+<td class="yellow">
+<div class="number red">112</div>
+<div class="symbol red">Cn</div>
+</td>
+
+<td class="white">
+<div class="number red">113</div>
+<div class="symbol red">Nh</div>
+</td>
+
+<td class="white">
+<div class="number red">114</div>
+<div class="symbol red">Fl</div>
+</td>
+
+<td class="white">
+<div class="number red">115</div>
+<div class="symbol red">Mc</div>
+</td>
+
+<td class="white">
+<div class="number red">116</div>
+<div class="symbol red">Lv</div>
+</td>
+
+<td class="white">
+<div class="number red">117</div>
+<div class="symbol red">Ts</div>
+</td>
+
+<td class="white">
+<div class="number red">118</div>
+<div class="symbol red">Og</div>
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<table>
+
+<tr>
+
+<td class="white">
+<div class="number">57</div>
+<div class="symbol">La</div>
+</td>
+
+<td class="white">
+<div class="number">58</div>
+<div class="symbol">Ce</div>
+</td>
+
+<td class="white">
+<div class="number">59</div>
+<div class="symbol">Pr</div>
+</td>
+
+<td class="white">
+<div class="number">60</div>
+<div class="symbol">Nd</div>
+</td>
+
+<td class="white">
+<div class="number red">61</div>
+<div class="symbol red">Pm</div>
+</td>
+
+<td class="white">
+<div class="number">62</div>
+<div class="symbol">Sm</div>
+</td>
+
+<td class="white">
+<div class="number">63</div>
+<div class="symbol">Eu</div>
+</td>
+
+<td class="white">
+<div class="number">64</div>
+<div class="symbol">Gd</div>
+</td>
+
+<td class="white">
+<div class="number">65</div>
+<div class="symbol">Tb</div>
+</td>
+
+<td class="white">
+<div class="number">66</div>
+<div class="symbol">Dy</div>
+</td>
+
+<td class="white">
+<div class="number">67</div>
+<div class="symbol">Ho</div>
+</td>
+
+<td class="white">
+<div class="number">68</div>
+<div class="symbol">Er</div>
+</td>
+
+<td class="white">
+<div class="number">69</div>
+<div class="symbol">Tm</div>
+</td>
+
+<td class="white">
+<div class="number">70</div>
+<div class="symbol">Yb</div>
+</td>
+
+<td class="white">
+<div class="number">71</div>
+<div class="symbol">Lu</div>
+</td>
+
+</tr>
+
+<tr>
+
+<td class="white">
+<div class="number">89</div>
+<div class="symbol">Ac</div>
+</td>
+
+<td class="white">
+<div class="number">90</div>
+<div class="symbol">Th</div>
+</td>
+
+<td class="white">
+<div class="number">91</div>
+<div class="symbol">Pa</div>
+</td>
+
+<td class="white">
+<div class="number">92</div>
+<div class="symbol">U</div>
+</td>
+
+<td class="white">
+<div class="number red">93</div>
+<div class="symbol red">Np</div>
+</td>
+
+<td class="white">
+<div class="number red">94</div>
+<div class="symbol red">Pu</div>
+</td>
+
+<td class="white">
+<div class="number red">95</div>
+<div class="symbol red">Am</div>
+</td>
+
+<td class="white">
+<div class="number red">96</div>
+<div class="symbol red">Cm</div>
+</td>
+
+<td class="white">
+<div class="number red">97</div>
+<div class="symbol red">Bk</div>
+</td>
+
+<td class="white">
+<div class="number red">98</div>
+<div class="symbol red">Cf</div>
+</td>
+
+<td class="white">
+<div class="number red">99</div>
+<div class="symbol red">Es</div>
+</td>
+
+<td class="white">
+<div class="number red">100</div>
+<div class="symbol red">Fm</div>
+</td>
+
+<td class="white">
+<div class="number red">101</div>
+<div class="symbol red">Md</div>
+</td>
+
+<td class="white">
+<div class="number red">102</div>
+<div class="symbol red">No</div>
+</td>
+
+<td class="white">
+<div class="number red">103</div>
+<div class="symbol red">Lr</div>
+</td>
+
+</tr>
+
+</table>
+
+
+</body>
+</html>
